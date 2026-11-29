@@ -1,8 +1,60 @@
-https://www.smogon.com/forums/threads/smogons-official-ladder-tournament-xiii-finals-won-by-welli0u.3790645/,OLT XIII,Finals
-https://www.smogon.com/forums/threads/smogons-official-ladder-tournament-xiii-semifinals.3789979/,OLT XIII,Semifinals
-https://www.smogon.com/forums/threads/oupl-ix-finals-won-by-squirtle-squad.3775642/,OUPL IX,Finals
-https://www.smogon.com/forums/threads/oupl-ix-semifinals.3775372/,OUPL IX,Semifinals
-https://www.smogon.com/forums/threads/oupl-viii-finals-won-by-blaziken-biryani.3756997/,OUPL VIII,Finals
-https://www.smogon.com/forums/threads/oupl-viii-semifinals.3756685/,OUPL VIII,Semifinals
-https://www.smogon.com/forums/threads/oupl-vii-finals-won-by-valorous-valiants.3734985/,OUPL VII,Finals
-https://www.smogon.com/forums/threads/oupl-vii-semifinals-tiebreak.3734018/,OUPL VII,Semifinals
+https://www.smogon.com/forums/threads/ubers-last-chance-final-won-by-s-matrix.3791764/,Ubers Last Chance 2026,Finals
+https://www.smogon.com/forums/threads/ubers-last-chance-semifinal.3791516/,Ubers Last Chance 2026,Semifinals
+https://www.smogon.com/forums/threads/ubers-last-chance-round-5-replays-required.3791391/,Ubers Last Chance 2026,Quarterfinals
+https://www.smogon.com/forums/threads/ubers-last-chance-round-4-replays-required.3791206/,Ubers Last Chance 2026,Top 16
+https://www.smogon.com/forums/threads/nu-homefield-finals-won-by-real-fv13.3791661/,NU Homefield 2026,Grand Finals
+https://www.smogon.com/forums/threads/nu-homefield-round-11-losers-finals.3791308/,NU Homefield 2026,Loser Finals
+https://www.smogon.com/forums/threads/nu-homefield-round-10.3791054/,NU Homefield 2026,Top 4
+https://www.smogon.com/forums/threads/nu-homefield-round-9-losers.3790695/,NU Homefield 2026,Loser Semifinals
+https://www.smogon.com/forums/threads/nu-homefield-round-8.3790334/,NU Homefield 2026,Top 8
+https://www.smogon.com/forums/threads/bw-ou-last-chance-3-no-johns-finals-won-by-raiza.3791637/,BW OU Last Chance #3,Finals
+https://www.smogon.com/forums/threads/bw-ou-last-chance-3-no-johns-round-6.3791537/,BW OU Last Chance #3,Semifinals
+https://www.smogon.com/forums/threads/bw-ou-last-chance-3-no-johns-round-5.3791369/,BW OU Last Chance #3,Quarterfinals
+https://www.smogon.com/forums/threads/bw-ou-last-chance-3-no-johns-round-4.3791212/,BW OU Last Chance #3,Top 16
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-16-grand-final-won-by-kustavan.3791616/,SM OU Summer Seasonal #6,Grand Finals
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-15-losers-final.3791545/,SM OU Summer Seasonal #6,Loser Finals
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-14.3791038/,SM OU Summer Seasonal #6,Top 4
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-13-losers-only.3790717/,SM OU Summer Seasonal #6,Loser Semifinals
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-12.3790388/,SM OU Summer Seasonal #6,Top 8
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-11-losers-only.3789907/,SM OU Summer Seasonal #6,Loser Quarterfinals
+https://www.smogon.com/forums/threads/sm-ou-summer-seasonal-6-round-10.3789615/,SM OU Summer Seasonal #6,Top 16
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-ubers-open-finals-won-by-rhmsitb.3791611/,SM Ubers Open III,Finals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-ubers-open-round-6.3791249/,SM Ubers Open III,Semifinals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-ubers-open-round-5.3791073/,SM Ubers Open III,Quarterfinals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-ubers-open-round-4.3790765/,SM Ubers Open III,Top 16
+https://www.smogon.com/forums/threads/oras-ou-last-chance-2-round-8-finals-won-by-noname6293.3791568/,ORAS OU Last Chance #2,Finals
+https://www.smogon.com/forums/threads/oras-ou-last-chance-2-round-7-replays-required.3791523/,ORAS OU Last Chance #2,Semifinals
+https://www.smogon.com/forums/threads/oras-ou-last-chance-2-round-6-replays-required.3791372/,ORAS OU Last Chance #2,Quarterfinals
+https://www.smogon.com/forums/threads/oras-ou-last-chance-2-round-5-replays-required.3791215/,ORAS OU Last Chance #2,Top 16
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-grand-final-won-by-padeli.3791528/,ADV Summer Seasonal #5,Grand Finals
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-round-15.3791375/,ADV Summer Seasonal #5,Loser Finals
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-round-14.3791022/,ADV Summer Seasonal #5,Top 4
+https://www.smogon.com/forums/threads/adv-adv-summer-seasonal-5-round-13.3790754/,ADV Summer Seasonal #5,Loser Semifinals
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-round-12.3790279/,ADV Summer Seasonal #5,Top 8
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-round-11.3789958/,ADV Summer Seasonal #5,Loser Quarterfinals
+https://www.smogon.com/forums/threads/adv-summer-seasonal-5-round-10.3789724/,ADV Summer Seasonal #5,Top 16
+https://www.smogon.com/forums/threads/anything-goes-last-chance-qualifier-finals-won-by-liliou.3791402/,AG Last Chance Qualifier 2026,Finals
+https://www.smogon.com/forums/threads/anything-goes-last-chance-qualifier-round-5.3791095/,AG Last Chance Qualifier 2026,Semifinals
+https://www.smogon.com/forums/threads/anything-goes-last-chance-qualifier-round-4-replays-required.3790801/,AG Last Chance Qualifier 2026,Quarterfinals
+https://www.smogon.com/forums/threads/smogon-champions-league-vi-finals-won-by-circuit-breakers.3791358/,SCL VI,Finals
+https://www.smogon.com/forums/threads/smogon-champions-league-vi-semifinals.3790740/,SCL VI,Semifinals
+https://www.smogon.com/forums/threads/scl-vi-replays.3787640/,SCL VI,Regular Season
+https://www.smogon.com/forums/threads/ou-last-chance-qualifier-finals-won-by-silent-waltz.3791346/,OU Last Chance Qualifier 2026,Finals
+https://www.smogon.com/forums/threads/ou-last-chance-qualifier-semifinals.3791037/,OU Last Chance Qualifier 2026,Semifinals
+https://www.smogon.com/forums/threads/ou-last-chance-qualifier-round-6.3790728/,OU Last Chance Qualifier 2026,Quarterfinals
+https://www.smogon.com/forums/threads/ou-last-chance-qualifier-round-5.3790309/,OU Last Chance Qualifier 2026,Top 16
+https://www.smogon.com/forums/threads/monotype-last-chance-finals-won-by-venesha.3791342/,Monotype Last Chance 2026,Finals
+https://www.smogon.com/forums/threads/monotype-last-chance-semifinals-replays-required.3790966/,Monotype Last Chance 2026,Semifinals
+https://www.smogon.com/forums/threads/monotype-last-chance-round-5-replays-required.3790682/,Monotype Last Chance 2026,Quarterfinals
+https://www.smogon.com/forums/threads/monotype-last-chance-round-4-replays-required.3790322/,Monotype Last Chance 2026,Top 16
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-14-finals-won-by-madaraaaa.3791339/,SV DOU Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-13-loser%E2%80%99s-finals.3790973/,SV DOU Fall Seasonnal 2026,Loser Finals
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-12.3790607/,SV DOU Fall Seasonnal 2026,Top 4
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-11-losers-only.3790237/,SV DOU Fall Seasonnal 2026,Loser Semifinals
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-10.3789889/,SV DOU Fall Seasonnal 2026,Top 8
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-9-losers-only.3789596/,SV DOU Fall Seasonnal 2026,Loser Quarterfinals
+https://www.smogon.com/forums/threads/sv-dou-fall-seasonal-round-8.3789272/,SV DOU Fall Seasonnal 2026,Top 16
+https://www.smogon.com/forums/threads/ru-cup-round-8-won-by-feliburn.3791305/,RU Cup 2026,Finals
+https://www.smogon.com/forums/threads/ru-cup-round-7.3790937/,RU Cup 2026,Semifinals
+https://www.smogon.com/forums/threads/ru-cup-round-6.3790649/,RU Cup 2026,Quarterfinals
+https://www.smogon.com/forums/threads/ru-cup-round-5.3790293/,RU Cup 2026,Top 16
