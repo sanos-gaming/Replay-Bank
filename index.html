@@ -308,7 +308,7 @@
     obj.dataset.j=j+1
   }
   
-  let [dic,dicMoves,dicItems,dicTeam,dicTera,dicLead]=[{},{},{},{},{},{}];
+  let [dic,dicMoves,dicItems,dicTeam,dicTera,dicLead,dicForms]=[{},{},{},{},{},{},{}];
   let isTera=false;
   
   function start(fromat=format){
@@ -831,7 +831,9 @@
       return string
     }
   }
-  
+
+  let monsWithImportantForms = ["arceus", "sylvally", "urshifu"]
+  let monsWithCosmeticForms = Array.from(["gastrodon", "dudunsparce", "maushold", "zarude", "vivillion", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna","sinistcha"])
   
   function createUsageTableSearched(data,refreshCores){
       const div=document.getElementById("usage-filtered")
@@ -844,6 +846,8 @@
       teamNo=0
       winNo=0
       const n = document.getElementById("sizeCore").value
+
+      dicForms={}
 
       data.forEach(a=>{
         let [x,i]=a
@@ -858,6 +862,12 @@
         if (i==0||i==1){
           let moveUsed={}
           team1.forEach((mon,j)=>{
+            let trueMon = monsWithCosmeticForms.find(aa=>mon.includes(aa))
+            if (trueMon) {
+              if (!dicForms[trueMon]) dicForms[trueMon]={}
+              if (!dicForms[trueMon][mon])dicForms[trueMon][mon]=[1,1]; else {dicForms[trueMon][mon][0]+=1;dicForms[trueMon][mon][1]+=1;}
+              mon = trueMon
+            }
             if(!dic[mon]) {dic[mon]={"usage":[1,1],"moves":{},"item":{}}; if (isTera) dic[mon].tera={}}
             else {dic[mon].usage[0]+=1;dic[mon].usage[1]+=1;}
             moves1[j].filter(ha=>ha!="").forEach(move=>{
@@ -878,13 +888,19 @@
           })          
           teamNo+=1;winNo+=1;
           if (team1.length>=n){
-          var cores1=combi(n,team1.sort())
+          var cores1=combi(n,team1.sort().map(mon => monsWithCosmeticForms.find(aa=>mon.includes(aa))||mon))
           cores1.forEach(core=>{
           if(dicTeam[core]){dicTeam[core][0]+=1;dicTeam[core][1]+=1}else{dicTeam[core]=[1,1]}})}
         }
         if (i==0||i==2){
           let moveUsed={}
           team2.forEach((mon,j)=>{
+            let trueMon = monsWithCosmeticForms.find(aa=>mon.includes(aa))
+            if (trueMon) {
+              if (!dicForms[trueMon]) dicForms[trueMon]={}
+              if (!dicForms[trueMon][mon])dicForms[trueMon][mon]=[1,0]; else {dicForms[trueMon][mon][0]+=1;}
+              mon = trueMon
+            }
             if(!dic[mon]) {dic[mon]={"usage":[1,0],"moves":{},"item":{}}; if (isTera) dic[mon].tera={}}
             else {dic[mon].usage[0]+=1;}
             moves2[j].filter(ha=>ha!="").forEach(move=>{
@@ -905,7 +921,7 @@
           })
           teamNo+=1
           if (team2.length>=n){
-          var cores2=combi(n,team2.sort())
+          var cores2=combi(n,team2.sort().map(mon => monsWithCosmeticForms.find(aa=>mon.includes(aa))||mon))
           cores2.forEach(core=>{
           if(dicTeam[core]){dicTeam[core][0]+=1}else{dicTeam[core]=[1,0]}})}
         }
@@ -944,6 +960,7 @@
         Object.keys(dicTeam).forEach(tea=>{
           if (dicTeam[tea][0]>=lim){
             team=tea.split(",")
+            console.log(team)
             teamOrd=sortByUsage(dic,team)
             string2+='<tr><td></td><td onclick="searchImage(this)" style="cursor:pointer"><div class="imTeam">'
             teamOrd.forEach(mon=>string2+='<div class="im_box"><img src="https://www.smogon.com/forums/media/minisprites/'+mon.replace("%","").replace("-totem","").replace("-*","")+'.png" loading="lazy" alt="'+mon.replace("%","").replace("-totem","").replace("-*","")+'" onclick="searchImage(this.alt)"></div>')
@@ -1110,7 +1127,7 @@
     posRef=document.querySelector("body").getBoundingClientRect()
 
     span = document.getElementById("popUpInfo")
-    string='<button onclick="closeInfo()">x</button><table><tr><th>Moves</th><th>Items</th>'+(isTera?"<th>Tera</th>":"")+'</tr><tr style="vertical-align:top"><td>'
+    string='<button onclick="closeInfo()">x</button><table><tr><th>Moves</th><th>Items</th>'+(isTera?"<th>Tera</th>":"")+(mon in dicForms?"<th>Forms</th>":"")+'</tr><tr style="vertical-align:top"><td>'
     string+='<table id="moveUsagePlus"><tr><th>N°</th><th>Move</th><th>Usage %</th><th>Raw Usage</th><th>Win %</th><th>Raw winrate</th></tr>'
     Object.keys(dic[mon].moves).forEach(move=>{
       string+="<tr><td></td><td><b>"+move+"</b></td>"
@@ -1141,6 +1158,18 @@
         string+='<td>'+dic[mon].tera[tera][0]+'</td>'
         string+='<td>'+(dic[mon].tera[tera][1]*100/(dic[mon].tera[tera][0])).toFixed(1)+"%</td>";
         string+='<td><b>'+dic[mon].tera[tera][1]+'</b>/'+dic[mon].tera[tera][0]+'</td></tr>'
+      })
+      string+="</table></td><td>"
+    }
+    if (mon in dicForms){
+      string+='<table id="formUsagePlus"><tr><th COLSPAN=2>Form</th><th>Usage %</th><th>Raw Usage</th><th>Win %</th><th>Raw winrate</th></tr>'
+      Object.keys(dicForms[mon]).forEach(form=>{
+        string+='<tr><td><img src="https://www.smogon.com/forums/media/minisprites/'+form+'.png" loading="lazy" width=24px></td>'
+        string+="<td>"+makeCleanUpper(form)+"</td>"
+        string+='<td>'+(dicForms[mon][form][0]*100/(dic[mon].usage[0])).toFixed(1)+"%</td>";
+        string+='<td>'+dicForms[mon][form][0]+'</td>'
+        string+='<td>'+(dicForms[mon][form][1]*100/(dicForms[mon][form][0])).toFixed(1)+"%</td>";
+        string+='<td><b>'+dicForms[mon][form][1]+'</b>/'+dicForms[mon][form][0]+'</td></tr>'
       })
       string+="</table></td><td>"
     }

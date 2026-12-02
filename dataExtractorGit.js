@@ -31,16 +31,16 @@ async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
 
   let info1,info2,team1,team2,turnCount
   if (!log.includes("|clearpoke")){
-      [info1,info2,team1,team2,turnCount]=getInfos(log)
+      [info1,info2,team1,team2,turnCount]=getInfos(log,format)
       while (team1.length<6) team1.push("")
       while (team2.length<6) team2.push("")
   }
   else {
-    team1 = log.filter(x=>x.includes("|poke|p1|")).map(x=>cleanName(x.split("|")[3]))
-    team2 = log.filter(x=>x.includes("|poke|p2|")).map(x=>cleanName(x.split("|")[3]))
+    team1 = log.filter(x=>x.includes("|poke|p1|")).map(x=>cleanName(x.split("|")[3])).map(x=>x.startsWith("arceus-")?"arceus":x)
+    team2 = log.filter(x=>x.includes("|poke|p2|")).map(x=>cleanName(x.split("|")[3])).map(x=>x.startsWith("arceus-")?"arceus":x)
     while (team1.length<6){team1.push("")}
     while (team2.length<6){team2.push("")}
-    [info1,info2,_,_,turnCount]=getInfos(log)
+    [info1,info2,_,_,turnCount]=getInfos(log,format)
   }
 
   
@@ -64,7 +64,7 @@ async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
   return format
 }
 
-function getInfos(log){
+function getInfos(log,format){
   let out=[{},{}]
   for (var i=1;i<3;i++){
     let nicks = {}
@@ -86,6 +86,12 @@ function getInfos(log){
     out[i-1]["moves"]=moves
     
     let items={}
+
+    // if (Object.values(nicks).includes("giratina-origin")) items["giratina-origin"] = "griseous-orb"
+    if (Object.values(detailChange).includes("zacian-crowned")) items["zacian"] = "rusted-sword"
+    if (Object.values(detailChange).includes("zamazenta-crowned")) items["zamazenta"] = "rusted-shield"
+    if (Object.values(detailChange).some(x=>x.includes("silvally-"))) items["silvally"] = `${Object.values(detailChange).filter(x=>x.includes("silvally-"))[0].split("-")[1]}-memory`
+
     let trickVar = undefined
     log.forEach(x=>{
       var [nick, item] = [[], []]
@@ -130,7 +136,8 @@ function getInfos(log){
         }
       }
     })
-    
+    //Everything should be covered, except the case of sticky barb from contact. Doable but annoying (if suddenly sticky barb look at last attack? but then stuff like skill swap... "if had item + item is sticky barb + nothing on opp team has sticky + last thing u hit has no item => that mon had barbs")
+
     log.forEach((x,index)=>{if ((x.includes("|detailschange|p"+i+"a: ")||x.includes("|detailschange|p"+i+"b: "))&!x.includes("Mimikyu-Busted")){
       detailChange[nicks[x.slice(20).split("|")[0]]]=cleanName(x.split("|")[3])
       if ((log[index+1].includes("|-mega")||log[index+1].includes("|-primal"))&log[index+1].split("|").length>=4) items[nicks[x.slice(20).split("|")[0]]] = "formItem:"+cleanName(log[index+1].split("|")[log[index+1].includes("|-mega")?4:3])
@@ -144,8 +151,67 @@ function getInfos(log){
         items[nicks[nick]]="Zmove:"+(moveToZ[log[index+1].split("|")[3]]||moveToZ[log[index+2].split("|")[3]])
       }
     }
-    //Everything should be covered, except the case of sticky barb from contact. Doable but annoying (if suddenly sticky barb look at last attack? but then stuff like skill swap... "if had item + item is sticky barb + nothing on opp team has sticky + last thing u hit has no item => that mon had barbs")
-    if (Object.values(nicks).includes("giratina-origin")) items["giratina-origin"]="griseous-orb"
+
+    //In tiers with z moves check that something else used it. Will still miss ~50% of all in gen 7 ubers...
+    if ((!format.includes("gen7") & !format.includes("nationnaldex"))||(!("arceus" in items) & (Object.values(items).some(x=>x.startsWith("Zmove:"))))){
+      if (Object.values(detailChange).some(x=>x.includes("arceus-"))){
+        switch (Object.values(detailChange).filter(x=>x.includes("arceus-"))[0].split("-")[1]){
+          case "fighting":
+            items["arceus"] = "fist-plate"
+            break
+          case "flying":
+            items["arceus"] = "sky-plate"
+            break
+          case "poison":
+            items["arceus"] = "toxic-plate"
+            break
+          case "ground":
+            items["arceus"] = "earth-plate"
+            break
+          case "rock":
+            items["arceus"] = "stone-plate"
+            break
+          case "bug":
+            items["arceus"] = "insect-plate"
+            break
+          case "ghost":
+            items["arceus"] = "spooky-plate"
+            break
+          case "steel":
+            items["arceus"] = "iron-plate"
+            break
+          case "fire":
+            items["arceus"] = "flame-plate"
+            break
+          case "water":
+            items["arceus"] = "splash-plate"
+            break
+          case "grass":
+            items["arceus"] = "meadow-plate"
+            break
+          case "electric":
+            items["arceus"] = "zap-plate"
+            break
+          case "psychic":
+            items["arceus"] = "mind-plate"
+            break
+          case "ice":
+            items["arceus"] = "icicle-plate"
+            break
+          case "dragon":
+            items["arceus"] = "draco-plate"
+            break
+          case "dark":
+            items["arceus"] = "dread-plate"
+            break
+          case "fairy":
+            items["arceus"] = "pixie-plate"
+            break
+        }
+          
+      }
+    }
+
     out[i-1]["items"]=items
     out[i-1]["changes"]=detailChange
 
@@ -157,6 +223,10 @@ function getInfos(log){
   out.push(+log.filter(x=>x.includes("|turn|")).at(-1).split("|")[2])
   return out
 }
+
+//test
+// const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
+// SingleReplayImport("https://replay.pokemonshowdown.com/gen9ubers-2715967015-q1si012cnghnmawmwe95ffhrt21i2kspw",db,undefined,undefined,false).then(()=>db.close())
 
 
 function StyleGuesser(team,moves,format){
@@ -346,8 +416,6 @@ async function exportData(format){
 
 // url="https://replay.pokemonshowdown.com/gen7ou-2000365211#/" //deleted replay
 // url="https://replay.pokemonshowdown.com/smogtours-gen3ou-56583"
-const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
-SingleReplayImport("https://replay.pokemonshowdown.com/smogtours-gen8ou-774283",db,undefined,undefined,false).then(()=>db.close())
 
 
 const warnedMessages = new Set();
@@ -397,20 +465,29 @@ async function createZmoveDic(){
 }
 
 let monsToUpdate=["arceus","silvally","zacian","zamazenta","urshifu"]
-let monsWithImportantForms = ["arceus", "sylvally", "urshifu"]
-let monsWithCosmeticForms = ["gastrodon", "dudunsparce", "maushold", "zarude", "vivillion", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna"]
 
 
-// refreshData()
+refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
   const dbAll = promisify(db.all).bind(db);
-  const rows= await dbAll('SELECT url,fetchid FROM replayData WHERE info1 LIKE "%sticky-barb%" OR info2 LIKE "%sticky-barb%"')
+  a = 'SELECT url,fetchid FROM replayData WHERE info1 LIKE "%trick%"'
+  Array.from(["arceus","silvally","zamazenta","zacian","giratina-origin"]).forEach(mon => a +=` OR team1 LIKE "%${mon}%" OR team2 LIKE "%${mon}%"`)
+  Array.from(["trick","switcheroo","sticky barb"]).forEach(thing => a +=` OR info1 LIKE "%${thing}%" OR info2 LIKE "%${thing}%"`)
+  const rows= await dbAll(a)
   console.log(`Redoing ${rows.length} replays`)
-  for (row of rows){
+  
+  const total = rows.length;
+  for (let i = 0; i < total; i++) {
+    row = rows[i]
     await SingleReplayImport(row.url,db,undefined,row.fetchid,true)
-  }
+
+    if ((i + 1) % 100 === 0 || i + 1 === total) {
+        const progress = ((i + 1) / total * 100).toFixed(1);
+        console.log(`[PROGRESS] ${i + 1}/${total} (${progress}%)`);
+    }
+}
   redoJSONFiles()
 }
 
