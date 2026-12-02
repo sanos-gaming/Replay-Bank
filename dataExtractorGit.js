@@ -86,12 +86,49 @@ function getInfos(log){
     out[i-1]["moves"]=moves
     
     let items={}
-    log.filter(x=>x.includes("p"+i+"a: ")||x.includes("p"+i+"b: ")).forEach(x=>{
+    let trickVar = undefined
+    log.forEach(x=>{
+      var [nick, item] = [[], []]
       if (x.includes("[from] item:")){
-        if (x.includes("|[of] p"+i)) {items[nicks[x.split("|[of] p"+i)[1].slice(3).replace("|","")]]=cleanName(x.split("|")[4].slice(13))}
-        else if (!x.includes("|[of] p"+(i%2+1))) items[nicks[x.split("|")[2].slice(5)]]=cleanName(x.split("|")[4].slice(13))
+        if (x.includes("|[of] p"+i)) {
+          nick.push(x.split("|[of] p"+i)[1].slice(3).replace("|",""))
+          item.push(cleanName(x.split("|")[4].slice(13)))
+        }
+        else if (!x.includes("|[of] p"+(i%2+1)) & x.split("|")[2].startsWith("p"+i)) {
+          nick.push(x.split("|")[2].slice(5))
+          item.push(cleanName(x.split("|")[4].slice(13)))
+        }
       }
-      else if (x.includes("|-enditem|p"+i)) items[nicks[x.split("|")[2].slice(5)]]=cleanName(x.split("|")[3])
+      else if (Array.from(["[from] move: Trick", "[from] move: Switcheroo"]).some(string=>x.includes(string))){
+        if (!trickVar){
+          trickVar = x
+        }
+        else {
+          if (trickVar.startsWith("|-enditem|p"+i)){
+            nick.push(trickVar.split("|")[2].slice(5))
+            item.push(cleanName(trickVar.split("|")[3]))
+          }
+          else if (trickVar.startsWith("|-item|p"+i)){
+            nick.push(trickVar.split("|")[2].slice(5))
+            item.push(cleanName(x.split("|")[3]))
+          }
+          else if (trickVar.startsWith("|-item|p"+(i%2+1))){
+            nick.push(x.split("|")[2].slice(5))
+            item.push(cleanName(trickVar.split("|")[3]))
+          }
+          trickVar = undefined
+        }
+      }
+      else if (x.includes("|-enditem|p"+i)) {
+        nick.push(x.split("|")[2].slice(5))
+        item.push(cleanName(x.split("|")[3]))
+      }
+      
+      for (var j=0;j<nick.length;j++){
+        if ((!items[nicks[nick[j]]]) & (nick[j] in nicks)){
+          items[nicks[nick[j]]] = item[j]
+        }
+      }
     })
     
     log.forEach((x,index)=>{if ((x.includes("|detailschange|p"+i+"a: ")||x.includes("|detailschange|p"+i+"b: "))&!x.includes("Mimikyu-Busted")){
@@ -103,10 +140,11 @@ function getInfos(log){
     if (log.some(line=>line.includes("|-zpower|"))){
       let index=log.findIndex(x=>x.startsWith("|-zpower|p"+i+"a:"))
       if (index!=-1) {
-        nick=log[index].slice(14)
+        var nick=log[index].slice(14)
         items[nicks[nick]]="Zmove:"+(moveToZ[log[index+1].split("|")[3]]||moveToZ[log[index+2].split("|")[3]])
       }
     }
+    //Everything should be covered, except the case of sticky barb from contact. Doable but annoying (if suddenly sticky barb look at last attack? but then stuff like skill swap... "if had item + item is sticky barb + nothing on opp team has sticky + last thing u hit has no item => that mon had barbs")
     if (Object.values(nicks).includes("giratina-origin")) items["giratina-origin"]="griseous-orb"
     out[i-1]["items"]=items
     out[i-1]["changes"]=detailChange
@@ -308,8 +346,8 @@ async function exportData(format){
 
 // url="https://replay.pokemonshowdown.com/gen7ou-2000365211#/" //deleted replay
 // url="https://replay.pokemonshowdown.com/smogtours-gen3ou-56583"
-// const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
-// SingleReplayImport("https://replay.pokemonshowdown.com/gen9randombattle-2463517337-c5y1urhlbhpyms47j7ay49b18mxhl32pw",db,undefined,undefined,false).then(()=>db.close())
+const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
+SingleReplayImport("https://replay.pokemonshowdown.com/smogtours-gen8ou-774283",db,undefined,undefined,false).then(()=>db.close())
 
 
 const warnedMessages = new Set();
@@ -363,12 +401,12 @@ let monsWithImportantForms = ["arceus", "sylvally", "urshifu"]
 let monsWithCosmeticForms = ["gastrodon", "dudunsparce", "maushold", "zarude", "vivillion", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna"]
 
 
-refreshData()
+// refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
   const dbAll = promisify(db.all).bind(db);
-  const rows= await dbAll('SELECT url,fetchid FROM replayData WHERE format LIKE "gen9randombattle"')
+  const rows= await dbAll('SELECT url,fetchid FROM replayData WHERE info1 LIKE "%sticky-barb%" OR info2 LIKE "%sticky-barb%"')
   console.log(`Redoing ${rows.length} replays`)
   for (row of rows){
     await SingleReplayImport(row.url,db,undefined,row.fetchid,true)
