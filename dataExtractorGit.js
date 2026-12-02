@@ -10,7 +10,7 @@ const sqlite3 = require('sqlite3').verbose();
 
 function cleanName(name){
   if(!name) return
-  return name.trim().split(",")[0].replace(" ","-").toLowerCase().replace("-resolute","").replace("-*","").replace("%","").replace("-totem","").replace(".","").replace("'","").replace("palafin-hero",'palafin').replace("mimikyu-busted","mimikyu").replace("terapagos-terastal","terapagos")
+  return name.trim().split(",")[0].replace(" ","-").toLowerCase().replace("-resolute","").replace("-*","").replace("%","").replace("-totem","").replace(".","").replace("'","")
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -29,28 +29,21 @@ async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
   const data = await resp.json()
   var log = data["log"].split("\n")
 
+  let info1,info2,team1,team2,turnCount
   if (!log.includes("|clearpoke")){
-      var team1=[]
-      var team2=[]
-      var teams=["lmao",team1,team2]
-      log.forEach(line=>{
-      for (var i=1;i<3;i++){
-          if (line.includes("|switch|p"+i+"a:")){
-          var mon = cleanName(line.split("|")[3])
-          if (!teams[i].includes(mon)){teams[i].push(mon)}
-      }}
-      })
-      while (team1.length<6){team1.push("")}
-      while (team2.length<6){team2.push("")}
+      [info1,info2,team1,team2,turnCount]=getInfos(log)
+      while (team1.length<6) team1.push("")
+      while (team2.length<6) team2.push("")
   }
   else {
-    var team1 = log.filter(x=>x.includes("|poke|p1|")).map(x=>cleanName(x.split("|")[3]))
-    var team2 = log.filter(x=>x.includes("|poke|p2|")).map(x=>cleanName(x.split("|")[3]))
+    team1 = log.filter(x=>x.includes("|poke|p1|")).map(x=>cleanName(x.split("|")[3]))
+    team2 = log.filter(x=>x.includes("|poke|p2|")).map(x=>cleanName(x.split("|")[3]))
     while (team1.length<6){team1.push("")}
     while (team2.length<6){team2.push("")}
+    [info1,info2,_,_,turnCount]=getInfos(log)
   }
 
-  let [info1,info2,turnCount]=getInfos(log)
+  
   
   info1.player=data.players[0]
   info2.player=data.players[1]
@@ -64,10 +57,10 @@ async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
   var toInsert = [fetchid,url,format,team1.join("."),team2.join("."),JSON.stringify(info1),JSON.stringify(info2),data["uploadtime"],IsASample([team1,team2],format),turnCount]
   
   // console.log(`INSERT INTO `+format+" (fetchid,url,team1,team2,player1,player2,style1,style2,date,isASample) VALUE("+toInsert+");")
-
+  debugger
   await db.serialize(() => {db.run("INSERT INTO replayData (fetchid,url,format,team1,team2,info1,info2,date,isASample,turnCount) VALUES (?,?,?,?,?,?,?,?,?,?);",toInsert,(err)=>{
   if (err?.code === "SQLITE_CONSTRAINT" && replace) {console.log("refreshing replay "+url);db.run("UPDATE replaydata SET fetchid=?, team1=?, team2=?, info1=?, info2=?, isASample=? WHERE url==?",[fetchid,team1.join("."),team2.join("."),JSON.stringify(info1),JSON.stringify(info2),IsASample([team1,team2],format),url])}})});
-  debugger
+  
   return format
 }
 
@@ -120,6 +113,7 @@ function getInfos(log){
 
     let line=log.filter(x=>x.startsWith("|-terastallize|p"+i))[0]
     if (line) out[i-1]["tera"]=[nicks[line.split("|")[2].slice(5)],line.split("|")[3]]
+    out.push(Object.values(nicks))
     debugger
   }
   out.push(+log.filter(x=>x.includes("|turn|")).at(-1).split("|")[2])
@@ -315,7 +309,7 @@ async function exportData(format){
 // url="https://replay.pokemonshowdown.com/gen7ou-2000365211#/" //deleted replay
 // url="https://replay.pokemonshowdown.com/smogtours-gen3ou-56583"
 // const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
-// SingleReplayImport("https://replay.pokemonshowdown.com/smogtours-gen7ubers-692184",db,undefined,undefined,false).then(()=>db.close())
+// SingleReplayImport("https://replay.pokemonshowdown.com/gen9randombattle-2463517337-c5y1urhlbhpyms47j7ay49b18mxhl32pw",db,undefined,undefined,false).then(()=>db.close())
 
 
 const warnedMessages = new Set();
@@ -328,7 +322,7 @@ function warnOnce(message) {
 
 }
 
-useCSVFile()
+// useCSVFile()
 async function useCSVFile(){
   const csv = await fs.readFileSync(path.join(__dirname, "listToImport.txt"),{ encoding: 'utf8', flag: 'r' }).split("\n").map(line=>line.replace("\r","").split(",")).filter(x=>x.length==3||x.length==2)
   for (infos of csv){
@@ -365,17 +359,21 @@ async function createZmoveDic(){
 }
 
 let monsToUpdate=["arceus","silvally","zacian","zamazenta","urshifu"]
+let monsWithImportantForms = ["arceus", "sylvally", "urshifu"]
+let monsWithCosmeticForms = ["gastrodon", "dudunsparce", "maushold", "zarude", "vivillion", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna"]
 
-// refreshData()
+
+refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
   const dbAll = promisify(db.all).bind(db);
-  const rows= await dbAll('SELECT url FROM replayData WHERE info1 LIKE "%undefined%" OR info2 LIKE "%undefined%"')
+  const rows= await dbAll('SELECT url,fetchid FROM replayData WHERE format LIKE "gen9randombattle"')
   console.log(`Redoing ${rows.length} replays`)
   for (row of rows){
-    await SingleReplayImport(row.url,db,undefined,undefined,true)
+    await SingleReplayImport(row.url,db,undefined,row.fetchid,true)
   }
+  redoJSONFiles()
 }
 
 // redoJSONFiles()
