@@ -10,7 +10,7 @@ const sqlite3 = require('sqlite3').verbose();
 
 function cleanName(name){
   if(!name) return
-  return name.trim().split(",")[0].replace(" ","-").toLowerCase().replace("-resolute","").replace("-*","").replace("%","").replace("-totem","").replace(".","").replace("'","")
+  return name.trim().split(",")[0].replace(" ","-").toLowerCase().replace("-resolute","").replace("-*","").replace("%","").replace("-totem","").replace(".","").replace("'","").replace(":","").replace("’","").replace("é","e").replace("é","e") //not the same é somehow
 }
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
@@ -226,7 +226,7 @@ function getInfos(log,format){
 
 //test
 // const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
-// SingleReplayImport("https://replay.pokemonshowdown.com/gen9ubers-2715967015-q1si012cnghnmawmwe95ffhrt21i2kspw",db,undefined,undefined,false).then(()=>db.close())
+// SingleReplayImport("https://replay.pokemonshowdown.com/gen7hackmonscup-871241841?p2",db,undefined,undefined,false).then(()=>db.close())
 
 
 function StyleGuesser(team,moves,format){
@@ -472,9 +472,9 @@ async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
   const dbAll = promisify(db.all).bind(db);
-  a = 'SELECT url,fetchid FROM replayData WHERE info1 LIKE "%trick%"'
-  Array.from(["arceus","silvally","zamazenta","zacian","giratina-origin"]).forEach(mon => a +=` OR team1 LIKE "%${mon}%" OR team2 LIKE "%${mon}%"`)
-  Array.from(["trick","switcheroo","sticky barb"]).forEach(thing => a +=` OR info1 LIKE "%${thing}%" OR info2 LIKE "%${thing}%"`)
+  a = 'SELECT url,fetchid FROM replayData WHERE info1 LIKE "trick"'
+  Array.from(["flab"]).forEach(mon => a +=` OR team1 LIKE "%${mon}%" OR team2 LIKE "%${mon}%"`)
+  // Array.from(["trick","switcheroo","sticky barb"]).forEach(thing => a +=` OR info1 LIKE "%${thing}%" OR info2 LIKE "%${thing}%"`)
   const rows= await dbAll(a)
   console.log(`Redoing ${rows.length} replays`)
   

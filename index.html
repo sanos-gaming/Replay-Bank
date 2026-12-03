@@ -559,7 +559,7 @@
       document.getElementById("switch").innerHTML="Switch to replays"
       document.getElementById("switchhaha").hidden=false
       document.getElementById("switchhaha").innerHTML="More stats"
-      tableFilter(true)
+      tableFilter(!Array.from(["random","factory","cup","staffbros"]).some(f=>format.includes(f))) //In random formats there are only 1 use teams so sorting 1k teams lags like hell. We let the user click
     }
     closeInfo()
   }
@@ -833,7 +833,7 @@
   }
 
   let monsWithImportantForms = ["arceus", "sylvally", "urshifu"]
-  let monsWithCosmeticForms = Array.from(["gastrodon", "dudunsparce", "maushold", "zarude", "vivillion", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna","sinistcha"])
+  let monsWithCosmeticForms = Array.from(["gastrodon", "dudunsparce", "maushold", "zarude", "vivillon", "tatsugiri","pikachu","minior","sawsbuck","florges", "polteageist", "alcremie", "oinkologne", "magearna","sinistcha","furfrou","unown"])
   
   function createUsageTableSearched(data,refreshCores){
       const div=document.getElementById("usage-filtered")
