@@ -1,150 +1,76 @@
-https://www.smogon.com/forums/threads/random-doubles-team-tournament-finals-won-by-mohabbatein.3790851/,RDTT 2026,Finals
-https://www.smogon.com/forums/threads/random-doubles-team-tour-semifinals.3790313/,RDTT 2026,Semifinals
-https://www.smogon.com/forums/threads/champions-random-battle-tournament-final-rounds-won-by-gom.3789964/,Champions RB Tournament 2026,Finals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2026-finals-won-by-team-canada.3788017/,World Cup of Randbats 2026,Finals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2026-semifinals.3787691/,World Cup of Randbats 2026,Semifinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2026-quarterfinals-tiebreaks-at-post-63.3786971/,World Cup of Randbats 2026,Quarterfinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2026-regular-season-relegation-tb-post-580.3785813/,World Cup of Randbats 2026,Regular Season
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2025-finals-won-by-team-canada.3770836/,World Cup of Randbats 2025,Finals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2025-semifinals.3770348/,World Cup of Randbats 2025,Semifinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2025-quarterfinals-relegation-tb-10.3770058/,World Cup of Randbats 2025,Quarterfinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2025-regular-season.3769022/,World Cup of Randbats 2025,Regular Season
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2024-finals-won-by-usne.3751749/,World Cup of Randbats 2024,Finals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2024-semifinals.3751234/,World Cup of Randbats 2024,Semifinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2024-quarterfinals-tb-68.3750363/,World Cup of Randbats 2024,Quarterfinals
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2024-regular-season-tb-post-570.3748519/,World Cup of Randbats 2024,Regular Season
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2023-playoffs-won-by-team-benelux.3727655/,World Cup of Randbats 2023,Playoffs
-https://www.smogon.com/forums/threads/world-cup-of-randbats-2023-regular-season.3726611/,World Cup of Randbats 2023,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-finals-won-by-flame-body-faction.3779182/,RBTT IX,Finals
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-semifinals-tb-post-51.3778537/,RBTT IX,Semifinals
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-7.3778176/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-6.3777852/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-5.3777551/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-4.3777233/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-3.3776893/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-ix-week-2.3776604/,RBTT IX,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-the-finals-won-by-team-zeraora.3761303/,RBTT VIII,Finals
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-semifinals.3760578/,RBTT VIII,Semifinals
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-round-7.3760076/,RBTT VIII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-round-6.3759718/,RBTT VIII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-round-5.3759295/,RBTT VIII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-round-4.3758907/,RBTT VIII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-viii-round-3.3758503/,RBTT VIII,Regular Season
-https://www.smogon.com/forums/threads/team-preview-random-battles-tour-semifinals-and-finals-won-by-petros.3743536/,Team Preview RB Tour 2026,Finals / Semifinals
-https://www.smogon.com/forums/threads/team-preview-random-battles-tour-round-5.3743095/,Team Preview RB Tour 2026,Quarterfinals
-https://www.smogon.com/forums/threads/team-preview-random-battles-tour-round-4.3742660/,Team Preview RB Tour 2026,Top 16
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-finals-won-by-team-chi-yu.3738175/,RBTT VII,Finals
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-semifinals.3737529/,RBTT VII,Semifinals
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-7.3736979/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-6.3736462/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-5.3735982/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-4.3735490/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-3.3734968/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-2.3734497/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-vii-week-1.3734044/,RBTT VII,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-finals-winner-team-victini.3660874/,RBTT III,Finals
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-semifinals.3660381/,RBTT III,Semifinals
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-7.3660162/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-6.3659903/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-5.3659589/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-4.3659341/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-3.3659130/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-2.3658912/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-3-week-1.3658705/,RBTT III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-finals-winners-team-hoopa.3647825/,RBTT II,Finals
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-semifinals.3647545/,RBTT II,Semifinals
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-7.3647318/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-6.3647055/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-5.3646798/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-4.3646497/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-3.3646236/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-2.3645988/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-team-tour-2-week-1.3645817/,RBTT II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-finals-won-by-team-metagross.3738602/,RB Extension League I,Finals
-https://www.smogon.com/forums/threads/random-battles-extension-league-semifinals.3738105/,RB Extension League I,Semifinals
-https://www.smogon.com/forums/threads/random-battles-extension-league-week-5.3737524/,RB Extension League I,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-week-4.3736991/,RB Extension League I,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-week-3.3736463/,RB Extension League I,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-week-2.3735963/,RB Extension League I,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-week-1.3735505/,RB Extension League I,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-playoffs-won-by-ttars.3779142/,RB Extension League III,Playoffs
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-7.3778844/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-6.3778524/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-5.3778177/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-4.3777839/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-3.3777554/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-2.3777232/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battle-extension-league-week-1.3776887/,RB Extension League III,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-finals-won-by-team-kangaskhan.3761696/,RB Extension League II,Finals
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-semi-finals.3761321/,RB Extension League II,Semifinals
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-7.3760958/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-6.3760532/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-5.3760083/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-4.3759729/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-3.3759299/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-2.3758906/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/random-battles-extension-league-2-round-1.3758519/,RB Extension League II,Regular Season
-https://www.smogon.com/forums/threads/rands-circuit-v-playoffs-won-by-michielleus.3775625/,RB Circuit V,Playoff
-https://www.smogon.com/forums/threads/gen-4-random-battle-open-finals-won-by-livid-washed.3774390/,Gen 4 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-4-random-battle-open-semifinals.3774160/,Gen 4 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-4-random-battle-open-quarterfinals-best-of-5-now.3773991/,Gen 4 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-4-random-battle-open-round-6.3773668/,Gen 4 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-finals-won-by-yerdunc.3769896/,Gen 5 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-6.3769715/,Gen 5 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-5.3769384/,Gen 5 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-4.3769038/,Gen 5 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-6-random-battle-open-finals-won-by-star-wheel.3765728/,Gen 6 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-6-random-battle-open-round-6.3765508/,Gen 6 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-6-random-battle-open-round-5.3765176/,Gen 6 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-6-random-battle-open-round-4.3764857/,Gen 6 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-7-random-battle-open-final-rounds-won-by-c0mp.3772020/,Gen 7 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-7-random-battle-open-round-6.3771767/,Gen 7 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-7-random-battle-open-round-5.3771377/,Gen 7 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-7-random-battle-open-round-4.3771097/,Gen 7 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-8-random-battle-open-finals-won-by-lady-writer.3767902/,Gen 8 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-8-random-battle-open-round-6.3767529/,Gen 8 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-8-random-battle-open-round-5.3767196/,Gen 8 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-8-random-battle-open-round-4.3766787/,Gen 8 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-1-random-battle-open-finals-won-by-chains-of-markov.3775100/,Gen 1 RB Open V,Finals / Semifinals
-https://www.smogon.com/forums/threads/gen-1-random-battle-open-quarterfinals-bo5.3774814/,Gen 1 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-1-random-battle-open-round-6.3774515/,Gen 1 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-2-random-battle-open-finals-won-by-r1c3m4n.3771633/,Gen 2 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-2-random-battle-open-semifinals.3771416/,Gen 2 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-2-random-battle-open-quarterfinals.3771148/,Gen 2 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-2-random-battle-open-round-6.3770737/,Gen 2 RB Open V,Top 16
-https://www.smogon.com/forums/threads/gen-3-random-battle-open-finals-won-by-masterj007.3766723/,Gen 3 RB Open V,Finals
-https://www.smogon.com/forums/threads/gen-3-random-battle-open-round-6.3766542/,Gen 3 RB Open V,Semifinals
-https://www.smogon.com/forums/threads/gen-3-random-battle-open-round-5.3766201/,Gen 3 RB Open V,Quarterfinals
-https://www.smogon.com/forums/threads/gen-3-random-battle-open-round-4.3765833/,Gen 3 RB Open V,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-4-open-won-by-gom.3786868/,Gen 4 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-4-open-round-6.3786579/,Gen 4 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-4-open-round-5.3786168/,Gen 4 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-4-open-round-4.3785903/,Gen 4 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-final-rounds-won-by-click-think.3789976/,Gen 5 RB Open VI,Finals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-6.3789602/,Gen 5 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-5.3789279/,Gen 5 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/gen-5-random-battle-open-round-4.3789056/,Gen 5 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-6-open-final-rounds-won-by-xceloh.3782918/,Gen 6 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-6-open-round-6.3782501/,Gen 6 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-6-open-round-5.3782269/,Gen 6 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-6-open-round-4.3781893/,Gen 6 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-7-open-final-rounds-won-by-lady-writer.3784830/,Gen 7 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-7-open-round-6.3784580/,Gen 7 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-7-open-round-5.3784274/,Gen 7 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-7-open-round-4.3783936/,Gen 7 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-8-open-finals-won-by-drifttrick.3787957/,Gen 8 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-8-open-round-6.3787616/,Gen 8 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-8-open-round-5.3787241/,Gen 8 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-8-open-round-4.3786914/,Gen 8 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-1-open-won-by-multiammiratore.3782520/,Gen 1 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-1-open-semifinals.3782175/,Gen 1 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-1-open-quarterfinals.3781767/,Gen 1 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-1-open-round-6.3781477/,Gen 1 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-2-open-final-rounds-won-by-july.3783585/,Gen 2 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-2-open-round-6.3783228/,Gen 2 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-2-open-round-5.3782920/,Gen 2 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-2-open-round-4.3782552/,Gen 2 RB Open VI,Top 16
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-3-open-final-rounds-won-by-mipc.3785805/,Gen 3 RB Open VI,Finals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-3-open-round-6.3785508/,Gen 3 RB Open VI,Semifinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-3-open-round-5.3785177/,Gen 3 RB Open VI,Quarterfinals
-https://www.smogon.com/forums/threads/random-battle-circuit-vi-gen-3-open-round-4.3784911/,Gen 3 RB Open VI,Top 16
+https://www.smogon.com/forums/threads/dpp-ou-last-chance-finals-won-by-dridri457.3792004/,DPP OU Last Chance 2026,Finals
+https://www.smogon.com/forums/threads/dpp-ou-last-chance-semifinals-no-johns.3791938/,DPP OU Last Chance 2026,Semifinals
+https://www.smogon.com/forums/threads/dpp-ou-last-chance-round-5-no-johns.3791811/,DPP OU Last Chance 2026,Quarterfinals
+https://www.smogon.com/forums/threads/dpp-ou-last-chance-round-4-no-johns.3791593/,DPP OU Last Chance 2026,Top 16
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-finals-won-by-bloshh.3791895/,SM PU Open III,Finals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-semis.3791688/,SM PU Open III,Semifinals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-round-4.3791352/,SM PU Open III,Quarterfinals
+https://www.smogon.com/forums/threads/ubers-last-chance-final-won-by-s-matrix.3791764/,Ubers Last Chance 2026,Finals
+https://www.smogon.com/forums/threads/ubers-last-chance-semifinal.3791516/,Ubers Last Chance 2026,Semifinals
+https://www.smogon.com/forums/threads/ubers-last-chance-round-5-replays-required.3791391/,Ubers Last Chance 2026,Quarterfinals
+https://www.smogon.com/forums/threads/ubers-last-chance-round-4-replays-required.3791206/,Ubers Last Chance 2026,Top 16
+https://www.smogon.com/forums/threads/zu-swiss-iv-finals-won-by-michael-jordan.3791749/,ZU Swiss IV,Finals
+https://www.smogon.com/forums/threads/zu-swiss-iv-semi-finals.3791442/,ZU Swiss IV,Semifinals
+https://www.smogon.com/forums/threads/zu-swiss-iv-quarter-finals.3791127/,ZU Swiss IV,Quarterfinals
+https://www.smogon.com/forums/threads/zu-swiss-iv-round-of-16.3790829/,ZU Swiss IV,Top 16
+https://www.smogon.com/forums/threads/uu-showtime-ii-finals-won-by-mipc.3791725/,UU Showtime II,Grand Finals
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-13-losers-bracket.3791317/,UU Showtime II,Loser Finals
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-12.3791029/,UU Showtime II,Top 4
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-11-losers-bracket.3790816/,UU Showtime II,Loser Semifinals
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-10.3790519/,UU Showtime II,Top 8
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-9-losers-bracket.3790072/,UU Showtime II,Loser Quarterfinals
+https://www.smogon.com/forums/threads/uu-showtime-ii-round-8.3789794/,UU Showtime II,Top 16
+https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-final-won-by-oranberryblissey10.3791704/,GSC Ubers Cup VI,Finals
+https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-semi-final.3791409/,GSC Ubers Cup VI,Semifinals
+https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-round-4.3791085/,GSC Ubers Cup VI,Quarterfinals
+https://www.smogon.com/forums/threads/uu-sm-grand-slam-iii-sm-uu-open-finals-won-by-lrb.3791694/,SM UU Open III,Finals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-6.3791433/,SM UU Open III,Semifinals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-5.3791079/,SM UU Open III,Quarterfinals
+https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-4.3790824/,SM UU Open III,Top 16
+https://www.smogon.com/forums/threads/nu-homefield-finals-won-by-real-fv13.3791661/,NU Homefield 2026,Grand Finals
+https://www.smogon.com/forums/threads/nu-homefield-round-11-losers-finals.3791308/,NU Homefield 2026,Loser Finals
+https://www.smogon.com/forums/threads/nu-homefield-round-10.3791054/,NU Homefield 2026,Top 4
+https://www.smogon.com/forums/threads/nu-homefield-round-9-losers.3790695/,NU Homefield 2026,Loser Semifinals
+https://www.smogon.com/forums/threads/nu-homefield-round-8.3790334/,NU Homefield 2026,Top 8
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-14-grand-finals-won-by-terekusai.3791638/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-13-losers-finals.3791636/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-12-winners-finals.3791294/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-11-losers-only.3790993/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-10.3790700/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-9-losers-only.3790288/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-8.3789956/,ND Doubles Fall Seasonnal 2026,Grand Finals
+https://www.smogon.com/forums/threads/ss-grand-slam-i-playoffs-finals-won-by-unstoppable1.3760237/,SS Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/dpp-grand-slam-i-playoffs-finals-won-by-heysup.3758423/,DPP Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/dpp-grand-slam-won-by-finchinator.3623942/,DPP Grand Slam 2017,Finals
+https://www.smogon.com/forums/threads/dpp-grand-slam-semifinals.3622555/,DPP Grand Slam 2017,Top 6
+https://www.smogon.com/forums/threads/dpp-grand-slam-quarterfinals.3621991/,DPP Grand Slam 2017,Top 12
+https://www.smogon.com/forums/threads/dpp-grand-slam-ii-playoffs-finals-won-by-milkshook.3772419/,DPP Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/rby-grand-slam-v-playoffs-won-by-toxin-boost.3787638/,RBY Grand Slam V,Playoffs
+https://www.smogon.com/forums/threads/rby-grand-slam-iv-playoffs-won-by-wanted-in-49-states.3768917/,RBY Grand Slam IV,Playoffs
+https://www.smogon.com/forums/threads/rby-grand-slam-iii-playoffs-won-by-gastlies.3748549/,RBY Grand Slam III,Playoffs
+https://www.smogon.com/forums/threads/rby-grand-slam-ii-playoffs-won-by-mrsoup.3726453/,RBY Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/rby-grand-slam-i-playoffs-won-by-ice-yazu.3706584/,RBY Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/gsc-grand-slam-iv-won-by-the_chungler.3778129/,GSC Grand Slam IV,Playoffs
+https://www.smogon.com/forums/threads/gsc-grand-slam-iii-custom-avatar-prize-playoffs-won-by-sanke-carp.3760362/,GSC Grand Slam III,Playoffs
+https://www.smogon.com/forums/threads/gsc-grand-slam-ii-won-by-dawnbuster.3740690/,GSC Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/gsc-grand-slam-i-playoffs-won-by-zben.3719371/,GSC Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/adv-grand-slam-iii-won-by-plague.3770750/,ADV Grand Slam III,Playoffs
+https://www.smogon.com/forums/threads/adv-grand-slam-ii-playoffs-won-by-scizornite.3752448/,ADV Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/adv-grand-slam-i-playoffs-won-by-temp.3732419/,ADV Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/adv-grand-slam-won-by-heysup.3625367/,ADV Grand Slam 2017,Finals
+https://www.smogon.com/forums/threads/adv-grand-slam-semifinals-finished.3624671/,ADV Grand Slam 2017,Top 6
+https://www.smogon.com/forums/threads/adv-grand-slam-quarterfinals-finished.3624155/,ADV Grand Slam 2017,Top 12
+https://www.smogon.com/forums/threads/bw-grand-slam-iii-playoffs-won-by-bughouse.3781942/,BW Grand Slam III,Playoffs
+https://www.smogon.com/forums/threads/bw-grand-slam-ii-playoffs-won-by-real-fv13.3764630/,BW Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/bw-grand-slam-i-playoffs-won-by-lpz.3743549/,BW Grand Slam I,Playoffs
+https://www.smogon.com/forums/threads/oras-grand-slam-iii-playoffs-won-by-c0mp.3787444/,ORAS Grand Slam III,Playoffs
+https://www.smogon.com/forums/threads/oras-grand-slam-ii-commencement-and-playoffs-won-by-thiago-nunes.3759227/,ORAS Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/ss-grand-slam-ii-playoffs-finals-won-by-bloshh.3778205/,SS Grand Slam II,Playoffs
+https://www.smogon.com/forums/threads/ss-grand-slam-ss-nu-open-finals-won-by-real-fv13.3777747/,SS NU Open II,Finals
+https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-semifinals.3777189/,SS NU Open II,Semifinals
+https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-round-5.3776880/,SS NU Open II,Quarterfinals
+https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-round-4.3776613/,SS NU Open II,Top 16
+https://www.smogon.com/forums/threads/ss-ru-open-round-7-finals-won-by-luuanfps.3777524/,SS RU Open II,Finals
+https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-6-semi-finals.3777198/,SS RU Open II,Semifinals
+https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-5-quarter-finals.3776868/,SS RU Open II,Quarterfinals
+https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-4.3776591/,SS RU Open II,Top 16
