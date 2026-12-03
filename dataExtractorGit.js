@@ -308,7 +308,7 @@ async function getHTML(url) {
     const browser = await chromium.launch({executablePath: "C:/Program Files/BraveSoftware/Brave-Browser/Application/brave.exe"});
     const page = await browser.newPage();
 
-    await page.goto(url,{"timeout":10000});
+    await page.goto(url,{"timeout":30000});
     const html = await page.content();
 
     await browser.close();
@@ -428,7 +428,7 @@ function warnOnce(message) {
 
 }
 
-// useCSVFile()
+useCSVFile()
 async function useCSVFile(){
   const csv = await fs.readFileSync(path.join(__dirname, "listToImport.txt"),{ encoding: 'utf8', flag: 'r' }).split("\n").map(line=>line.replace("\r","").split(",")).filter(x=>x.length==3||x.length==2)
   for (infos of csv){
@@ -467,7 +467,7 @@ async function createZmoveDic(){
 let monsToUpdate=["arceus","silvally","zacian","zamazenta","urshifu"]
 
 
-refreshData()
+// refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
