@@ -17,8 +17,9 @@ function cleanName(name){
 //Functions relating to filling a line of the sheet from nothing but the replay url
 
 async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
-  let format = url.replace("https://","").replace("replay.pokemonshowdown.com/","").replace("smogtours-","").replace("gold-","").replace("netbattle-","").replace("shoddy-","").replace("pokemononline-","").replace("pokemonshowdown-","").split("-")[0]
+  let format = url.replace("https://","").replace("replay.pokemonshowdown.com/","").replace("smogtours-","").replace("gold-","").replace("netbattle-","").replace("shoddy-","").replace("pokemononline-","").replace("pokemonshowdown-","").replace("china-","").split("-")[0]
   if (format=="ou") format="gen6ou"
+  format = format.replace("bo3","")
   
   url="https://replay.pokemonshowdown.com/"+url.replace("https://","").replace("replay.pokemonshowdown.com/","")
   url = url.replace("?p2","").replace("#/","")
@@ -59,7 +60,7 @@ async function SingleReplayImport(url,db,toururl="",fetchid=-1,replace=false) {
   // console.log(`INSERT INTO `+format+" (fetchid,url,team1,team2,player1,player2,style1,style2,date,isASample) VALUE("+toInsert+");")
   debugger
   await db.serialize(() => {db.run("INSERT INTO replayData (fetchid,url,format,team1,team2,info1,info2,date,isASample,turnCount) VALUES (?,?,?,?,?,?,?,?,?,?);",toInsert,(err)=>{
-  if (err?.code === "SQLITE_CONSTRAINT" && replace) {console.log("refreshing replay "+url);db.run("UPDATE replaydata SET fetchid=?, team1=?, team2=?, info1=?, info2=?, isASample=? WHERE url==?",[fetchid,team1.join("."),team2.join("."),JSON.stringify(info1),JSON.stringify(info2),IsASample([team1,team2],format),url])}})});
+  if (err?.code === "SQLITE_CONSTRAINT" && replace) {console.log("refreshing replay "+url);db.run("UPDATE replaydata SET fetchid=?, format=?, team1=?, team2=?, info1=?, info2=?, isASample=? WHERE url==?",[fetchid,format,team1.join("."),team2.join("."),JSON.stringify(info1),JSON.stringify(info2),IsASample([team1,team2],format),url])}})});
   
   return format
 }
@@ -428,7 +429,7 @@ function warnOnce(message) {
 
 }
 
-useCSVFile()
+// useCSVFile()
 async function useCSVFile(){
   const csv = await fs.readFileSync(path.join(__dirname, "listToImport.txt"),{ encoding: 'utf8', flag: 'r' }).split("\n").map(line=>line.replace("\r","").split(",")).filter(x=>x.length==3||x.length==2)
   for (infos of csv){
@@ -467,13 +468,13 @@ async function createZmoveDic(){
 let monsToUpdate=["arceus","silvally","zacian","zamazenta","urshifu"]
 
 
-// refreshData()
+refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
   const dbAll = promisify(db.all).bind(db);
-  a = 'SELECT url,fetchid FROM replayData WHERE info1 LIKE "trick"'
-  Array.from(["flab"]).forEach(mon => a +=` OR team1 LIKE "%${mon}%" OR team2 LIKE "%${mon}%"`)
+  a = 'SELECT url,fetchid FROM replayData WHERE format LIKE "%bo%" or format="china"'
+  // Array.from(["flab"]).forEach(mon => a +=` OR team1 LIKE "%${mon}%" OR team2 LIKE "%${mon}%"`)
   // Array.from(["trick","switcheroo","sticky barb"]).forEach(thing => a +=` OR info1 LIKE "%${thing}%" OR info2 LIKE "%${thing}%"`)
   const rows= await dbAll(a)
   console.log(`Redoing ${rows.length} replays`)
