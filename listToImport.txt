@@ -1,76 +1,37 @@
-https://www.smogon.com/forums/threads/dpp-ou-last-chance-finals-won-by-dridri457.3792004/,DPP OU Last Chance 2026,Finals
-https://www.smogon.com/forums/threads/dpp-ou-last-chance-semifinals-no-johns.3791938/,DPP OU Last Chance 2026,Semifinals
-https://www.smogon.com/forums/threads/dpp-ou-last-chance-round-5-no-johns.3791811/,DPP OU Last Chance 2026,Quarterfinals
-https://www.smogon.com/forums/threads/dpp-ou-last-chance-round-4-no-johns.3791593/,DPP OU Last Chance 2026,Top 16
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-finals-won-by-bloshh.3791895/,SM PU Open III,Finals
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-semis.3791688/,SM PU Open III,Semifinals
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-pu-open-round-4.3791352/,SM PU Open III,Quarterfinals
-https://www.smogon.com/forums/threads/ubers-last-chance-final-won-by-s-matrix.3791764/,Ubers Last Chance 2026,Finals
-https://www.smogon.com/forums/threads/ubers-last-chance-semifinal.3791516/,Ubers Last Chance 2026,Semifinals
-https://www.smogon.com/forums/threads/ubers-last-chance-round-5-replays-required.3791391/,Ubers Last Chance 2026,Quarterfinals
-https://www.smogon.com/forums/threads/ubers-last-chance-round-4-replays-required.3791206/,Ubers Last Chance 2026,Top 16
-https://www.smogon.com/forums/threads/zu-swiss-iv-finals-won-by-michael-jordan.3791749/,ZU Swiss IV,Finals
-https://www.smogon.com/forums/threads/zu-swiss-iv-semi-finals.3791442/,ZU Swiss IV,Semifinals
-https://www.smogon.com/forums/threads/zu-swiss-iv-quarter-finals.3791127/,ZU Swiss IV,Quarterfinals
-https://www.smogon.com/forums/threads/zu-swiss-iv-round-of-16.3790829/,ZU Swiss IV,Top 16
-https://www.smogon.com/forums/threads/uu-showtime-ii-finals-won-by-mipc.3791725/,UU Showtime II,Grand Finals
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-13-losers-bracket.3791317/,UU Showtime II,Loser Finals
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-12.3791029/,UU Showtime II,Top 4
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-11-losers-bracket.3790816/,UU Showtime II,Loser Semifinals
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-10.3790519/,UU Showtime II,Top 8
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-9-losers-bracket.3790072/,UU Showtime II,Loser Quarterfinals
-https://www.smogon.com/forums/threads/uu-showtime-ii-round-8.3789794/,UU Showtime II,Top 16
-https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-final-won-by-oranberryblissey10.3791704/,GSC Ubers Cup VI,Finals
-https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-semi-final.3791409/,GSC Ubers Cup VI,Semifinals
-https://www.smogon.com/forums/threads/gsc-ubers-cup-vi-round-4.3791085/,GSC Ubers Cup VI,Quarterfinals
-https://www.smogon.com/forums/threads/uu-sm-grand-slam-iii-sm-uu-open-finals-won-by-lrb.3791694/,SM UU Open III,Finals
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-6.3791433/,SM UU Open III,Semifinals
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-5.3791079/,SM UU Open III,Quarterfinals
-https://www.smogon.com/forums/threads/sm-grand-slam-iii-sm-uu-round-4.3790824/,SM UU Open III,Top 16
-https://www.smogon.com/forums/threads/nu-homefield-finals-won-by-real-fv13.3791661/,NU Homefield 2026,Grand Finals
-https://www.smogon.com/forums/threads/nu-homefield-round-11-losers-finals.3791308/,NU Homefield 2026,Loser Finals
-https://www.smogon.com/forums/threads/nu-homefield-round-10.3791054/,NU Homefield 2026,Top 4
-https://www.smogon.com/forums/threads/nu-homefield-round-9-losers.3790695/,NU Homefield 2026,Loser Semifinals
-https://www.smogon.com/forums/threads/nu-homefield-round-8.3790334/,NU Homefield 2026,Top 8
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-14-grand-finals-won-by-terekusai.3791638/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-13-losers-finals.3791636/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-12-winners-finals.3791294/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-11-losers-only.3790993/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-10.3790700/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-9-losers-only.3790288/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/national-dex-doubles-fall-seasonal-2026-round-8.3789956/,ND Doubles Fall Seasonnal 2026,Grand Finals
-https://www.smogon.com/forums/threads/ss-grand-slam-i-playoffs-finals-won-by-unstoppable1.3760237/,SS Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/dpp-grand-slam-i-playoffs-finals-won-by-heysup.3758423/,DPP Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/dpp-grand-slam-won-by-finchinator.3623942/,DPP Grand Slam 2017,Finals
-https://www.smogon.com/forums/threads/dpp-grand-slam-semifinals.3622555/,DPP Grand Slam 2017,Top 6
-https://www.smogon.com/forums/threads/dpp-grand-slam-quarterfinals.3621991/,DPP Grand Slam 2017,Top 12
-https://www.smogon.com/forums/threads/dpp-grand-slam-ii-playoffs-finals-won-by-milkshook.3772419/,DPP Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/rby-grand-slam-v-playoffs-won-by-toxin-boost.3787638/,RBY Grand Slam V,Playoffs
-https://www.smogon.com/forums/threads/rby-grand-slam-iv-playoffs-won-by-wanted-in-49-states.3768917/,RBY Grand Slam IV,Playoffs
-https://www.smogon.com/forums/threads/rby-grand-slam-iii-playoffs-won-by-gastlies.3748549/,RBY Grand Slam III,Playoffs
-https://www.smogon.com/forums/threads/rby-grand-slam-ii-playoffs-won-by-mrsoup.3726453/,RBY Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/rby-grand-slam-i-playoffs-won-by-ice-yazu.3706584/,RBY Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/gsc-grand-slam-iv-won-by-the_chungler.3778129/,GSC Grand Slam IV,Playoffs
-https://www.smogon.com/forums/threads/gsc-grand-slam-iii-custom-avatar-prize-playoffs-won-by-sanke-carp.3760362/,GSC Grand Slam III,Playoffs
-https://www.smogon.com/forums/threads/gsc-grand-slam-ii-won-by-dawnbuster.3740690/,GSC Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/gsc-grand-slam-i-playoffs-won-by-zben.3719371/,GSC Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/adv-grand-slam-iii-won-by-plague.3770750/,ADV Grand Slam III,Playoffs
-https://www.smogon.com/forums/threads/adv-grand-slam-ii-playoffs-won-by-scizornite.3752448/,ADV Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/adv-grand-slam-i-playoffs-won-by-temp.3732419/,ADV Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/adv-grand-slam-won-by-heysup.3625367/,ADV Grand Slam 2017,Finals
-https://www.smogon.com/forums/threads/adv-grand-slam-semifinals-finished.3624671/,ADV Grand Slam 2017,Top 6
-https://www.smogon.com/forums/threads/adv-grand-slam-quarterfinals-finished.3624155/,ADV Grand Slam 2017,Top 12
-https://www.smogon.com/forums/threads/bw-grand-slam-iii-playoffs-won-by-bughouse.3781942/,BW Grand Slam III,Playoffs
-https://www.smogon.com/forums/threads/bw-grand-slam-ii-playoffs-won-by-real-fv13.3764630/,BW Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/bw-grand-slam-i-playoffs-won-by-lpz.3743549/,BW Grand Slam I,Playoffs
-https://www.smogon.com/forums/threads/oras-grand-slam-iii-playoffs-won-by-c0mp.3787444/,ORAS Grand Slam III,Playoffs
-https://www.smogon.com/forums/threads/oras-grand-slam-ii-commencement-and-playoffs-won-by-thiago-nunes.3759227/,ORAS Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/ss-grand-slam-ii-playoffs-finals-won-by-bloshh.3778205/,SS Grand Slam II,Playoffs
-https://www.smogon.com/forums/threads/ss-grand-slam-ss-nu-open-finals-won-by-real-fv13.3777747/,SS NU Open II,Finals
-https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-semifinals.3777189/,SS NU Open II,Semifinals
-https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-round-5.3776880/,SS NU Open II,Quarterfinals
-https://www.smogon.com/forums/threads/ss-grand-slam-nu-open-round-4.3776613/,SS NU Open II,Top 16
-https://www.smogon.com/forums/threads/ss-ru-open-round-7-finals-won-by-luuanfps.3777524/,SS RU Open II,Finals
-https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-6-semi-finals.3777198/,SS RU Open II,Semifinals
-https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-5-quarter-finals.3776868/,SS RU Open II,Quarterfinals
-https://www.smogon.com/forums/threads/ss-grand-slam-ii-ru-open-round-4.3776591/,SS RU Open II,Top 16
+https://www.smogon.com/forums/threads/teamballo-v-finals-won-by-skeletan-skeledirges.3779489/,Teamballo V,Finals
+https://www.smogon.com/forums/threads/teamballo-v-semifinals.3779138/,Teamballo V,Semifinals
+https://www.smogon.com/forums/threads/teamballo-iv-finals-won-by-anna-pepe-ponytas.3758521/,Teamballo IV,Finals
+https://www.smogon.com/forums/threads/teamballo-iv-semifinals.3758144/,Teamballo IV,Semifinals
+https://www.smogon.com/forums/threads/teamballo-iii-finals-won-by-anna-pepe-ponytas.3732169/,Teamballo III,Finals
+https://www.smogon.com/forums/threads/teamballo-iii-semifinals-tiebreaks-post-24.3731567/,Teamballo III,Semifinals
+https://www.smogon.com/forums/threads/teamballo-ii-finals-won-by-the-tyrannical-tinkatons.3716182/,Teamballo II,Finals
+https://www.smogon.com/forums/threads/teamballo-ii-semifinals.3715331/,Teamballo II,Semifinals
+https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-finals%E3%80%90won-by-dawn-of-lightning%E3%80%91.3762436/,CNPL I,Finals
+https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-semifinal-tiebreak.3762097/,CNPL I,Semifinals Tiebreaks
+https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-semifinal.3761713/,CNPL I,Semifinals
+https://www.smogon.com/forums/threads/chinese-champions-league-i-finals-won-by-blossom-eternals.3789567/,CNCL I,Finals
+https://www.smogon.com/forums/threads/chinese-champions-league-i-semifinals.3789075/,CNCL I,Semifinals
+https://www.smogon.com/forums/threads/chinese-premier-league-ii-finals-won-by-seven-nights-stardust.3780761/,CNPL II,Finals
+https://www.smogon.com/forums/threads/chinese-premier-league-ii-semifinals.3779920/,CNPL II,Semifinals
+https://www.smogon.com/forums/threads/npl-2026-finals-gewonnen-von-den-ballermann-bierb%C3%A4ren.3790268/,NPL 2026,Finals
+https://www.smogon.com/forums/threads/npl-2026-semifinals.3789600/,NPL 2026,Semifinals
+https://www.smogon.com/forums/threads/npl-2025-finals-won-by-kinetic-kokos.3771684/,NPL 2025,Finals
+https://www.smogon.com/forums/threads/npl-2025-semifinal-tie-break-post-21.3771081/,NPL 2025,Semifinals
+https://www.smogon.com/forums/threads/masters-league-finals-won-by-goldenrod-gholdengos.3765119/,Masters League,Finals
+https://www.smogon.com/forums/threads/masters-league-semifinals.3764848/,Masters League,Semifinals
+https://www.smogon.com/forums/threads/oufl-ii-finals-won-by-celestial-clodsires.3776193/,OUFL II,Finals
+https://www.smogon.com/forums/threads/oufl-ii-semifinals.3775904/,OUFL II,Semifinals
+https://www.smogon.com/forums/threads/oufl-i-finals-slugmas-win.3757750/,OUFL I,Finals
+https://www.smogon.com/forums/threads/oufl-i-semifinals.3757375/,OUFL I,Semifinals
+https://www.smogon.com/forums/threads/lgbtpl-ii-finals-won-by-make-it-its-rain.3785853/,LGBTPL II,Finals
+https://www.smogon.com/forums/threads/lgbtpl-ii-semi-finals.3785600/,LGBTPL II,Semifinals
+https://www.smogon.com/forums/threads/dynasty-premier-league-finals-won-by-celestial-dragons.3782972/,DPL I,Finals
+https://www.smogon.com/forums/threads/dynasty-premier-league-i-semifinals.3782622/,DPL I,Semifinals
+https://www.smogon.com/forums/threads/istt-iii-finals-won-by-the-slugs.3778919/,ISTT III,Finals
+https://www.smogon.com/forums/threads/istt-iii-semifinals.3778588/,ISTT III,Semifinals
+https://www.smogon.com/forums/threads/istt-ii-finals-tiebreaker-17-won-by-the-slugs.3764063/,ISTT II,Finals
+https://www.smogon.com/forums/threads/istt-ii-semifinals.3763732/,ISTT II,Semifinals
+https://www.smogon.com/forums/threads/lower-tiers-world-cup-finals-won-by-us-south.3770001/,Low Tiers WC 2025,Finals
+https://www.smogon.com/forums/threads/lower-tiers-world-cup-semifinals.3769337/,Low Tiers WC 2025,Semifinals
+https://www.smogon.com/forums/threads/mspl-ii-finals-won-by-all-dynasty-emperors.3766581/,MSPL II,Finals
+https://www.smogon.com/forums/threads/mspl-ii-semi-finals-tiebreaks-at-28.3765910/,MSPL II,Semifinals
