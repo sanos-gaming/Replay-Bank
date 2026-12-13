@@ -1,0 +1,4 @@
+All of these sprites where copied from https://github.com/smogon/sprites/tree/master
+I do not own any of these sprites, nor have I created them.
+Last updated on 13/12/2026.
+Some of these are made by nintendo while others are fan made, check the original repo for more informations. 

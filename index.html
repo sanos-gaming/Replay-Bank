@@ -403,8 +403,8 @@
       let visuTeam = dataLine["team"+i].map(mon=>(changes[mon]||mon))
       // let items=dataLine["team"+i].map(mon=>dataLine["info"+i].items[mon]?.replace("formItem:","").replace('Zmove:','')||"")
       visuTeam.forEach((mon,j)=>{
-        string+='<div class="im_box"><img src='+(mon==""?'"https://www.smogon.com/__assets/sprites/forumsprites/unknown-4Q5LITQE.png"':'"https://www.smogon.com/forums/media/minisprites/'+mon+'.png"') +' loading="lazy" '+((i==1&mon!="")?'style="transform:scaleX(-1)"':"")+' width="auto" height="auto"></div>'
-        // if (items[j]!="") string+='<img src="https://www.smogon.com/forums/media/minisprites/'+items[j]+'.png" loading="lazy">'
+        string+='<div class="im_box"><img src='+(mon==""?'"https://www.smogon.com/__assets/sprites/forumsprites/unknown-4Q5LITQE.png"':'"./src/minisprites/'+mon+'.png"') +' loading="lazy" '+((i==1&mon!="")?'style="transform:scaleX(-1)"':"")+' width="auto" height="auto"></div>'
+        // if (items[j]!="") string+='<img src="./src/minisprites/'+items[j]+'.png" loading="lazy">'
         // string+='</span>'
       })
       if (i==1) string+= '</div><div class="vsText"><b>VS</b></div><div class="imTeam2">'
@@ -939,7 +939,7 @@
         string+='<tr><td></td>'
         mon2=mon.replace("-totem","").replace("-*","")
         var monUpper=makeCleanUpper(mon2)
-        string+='<td onclick="searchImage(this)" style="cursor:pointer"><img src="https://www.smogon.com/forums/media/minisprites/'+mon2.replace("%","")+'.png" alt="'+mon2.replace("%","")+'" ></td>'
+        string+='<td onclick="searchImage(this)" style="cursor:pointer"><img src="./src/minisprites/'+mon2.replace("%","")+'.png" alt="'+mon2.replace("%","")+'" ></td>'
         string+='<td>'+(mon.includes("tapu")?monUpper.replace("-"," "):monUpper)+'</td><td data-mon="'+mon2+'" onclick="showInfoMon(this)" style="cursor:pointer"><b class="infoButton">+</b></td>';
         string+='<td>'+(dic[mon].usage[0]*100/(teamNo)).toFixed(1)+"%</td>";
         string+='<td>'+dic[mon].usage[0]+'</td>'
@@ -963,7 +963,7 @@
             console.log(team)
             teamOrd=sortByUsage(dic,team)
             string2+='<tr><td></td><td onclick="searchImage(this)" style="cursor:pointer"><div class="imTeam">'
-            teamOrd.forEach(mon=>string2+='<div class="im_box"><img src="https://www.smogon.com/forums/media/minisprites/'+mon.replace("%","").replace("-totem","").replace("-*","")+'.png" loading="lazy" alt="'+mon.replace("%","").replace("-totem","").replace("-*","")+'" onclick="searchImage(this.alt)"></div>')
+            teamOrd.forEach(mon=>string2+='<div class="im_box"><img src="./src/minisprites/'+mon.replace("%","").replace("-totem","").replace("-*","")+'.png" loading="lazy" alt="'+mon.replace("%","").replace("-totem","").replace("-*","")+'" onclick="searchImage(this.alt)"></div>')
             string2+='</div></td><td>'+(dicTeam[team][0]*100/(teamNo)).toFixed(1)+"%</td>";
             string2+='<td>'+dicTeam[team][0]+'</td>'
             string2+='<td>'+(dicTeam[team][1]*100/dicTeam[team][0]).toFixed(1)+"%</td>";
@@ -991,7 +991,7 @@
       if (items.length>0){
         string='<table id="itemUsage"><tr><th>N°</th><th COLSPAN=3>Item'+(items.some(x=>x.includes("Zmove:"))?" (no Z cristals)":"")+'</th><th>Usage %</th><th>Raw Usage</th>'
         items.filter(x=>!x.includes("Zmove:")).forEach(item=>{
-          string+='<tr><td></td><td><img src="https://www.smogon.com/forums/media/minisprites/'+item+'.png" loading="lazy"></td>'
+          string+='<tr><td></td><td><img src="./src/minisprites/'+item+'.png" loading="lazy"></td>'
           string+='<td><b>'+makeCleanUpper(item.replace("-"," "))+'</b></td><td data-thing="item:'+item+'" onclick="showInfoElse(this)" style="cursor:pointer"><b class="infoButton">+</b></td>'
           string+='<td>'+(dicItems[item][0]*100/(teamNo*6)).toFixed(1)+"%</td>";
           string+='<td>'+dicItems[item][0]+'</td></tr>'
@@ -1002,7 +1002,7 @@
         if (items.some(x=>x.includes("Zmove:"))){
           string='<table id="zUsage"><tr><th>N°</th><th COLSPAN=3>Z-cristal</th><th>Usage %</th><th>Raw Usage</th>'
           items.filter(x=>x.includes("Zmove:")).map(x=>x.replace("Zmove:","")).forEach(item=>{
-            string+='<tr><td></td><td><img src="https://www.smogon.com/forums/media/minisprites/'+item+'.png" loading="lazy"></td>'
+            string+='<tr><td></td><td><img src="./src/minisprites/'+item+'.png" loading="lazy"></td>'
             string+='<td><b>'+makeCleanUpper(item)+'</b></td><td data-thing="item:'+item+'" onclick="showInfoElse(this)" style="cursor:pointer"><b class="infoButton">+</b></td>'
             string+='<td>'+(dicItems["Zmove:"+item][0]*100/(teamNo)).toFixed(1)+"%</td>";
             string+='<td>'+dicItems["Zmove:"+item][0]+'</td></tr>'
@@ -1106,7 +1106,7 @@
     }
     let popup=document.getElementById("popUpSearchClick")
     popup.hidden=false
-    popup.innerHTML="Now showing replays featuring : "+searches.map(x=>x.value).filter(x=>x!="").map(x=>'<img src="https://www.smogon.com/forums/media/minisprites/'+x+'.png" alt="'+x+'" </img>').join(", ")+' <button onclick="undo(this.value)" value="'+searchesBef.join(",")+'">Undo</button>'
+    popup.innerHTML="Now showing replays featuring : "+searches.map(x=>x.value).filter(x=>x!="").map(x=>'<img src="./src/minisprites/'+x+'.png" alt="'+x+'" </img>').join(", ")+' <button onclick="undo(this.value)" value="'+searchesBef.join(",")+'">Undo</button>'
     stillHide=true
     popupClickSearchID=setTimeout(()=>{if (stillHide) popup.hidden=true},10000)
   }
@@ -1140,7 +1140,7 @@
 
     string+='<table id="itemUsagePlus"><tr><th>N°</th><th COLSPAN=2>Item</th><th>Usage %</th><th>Raw Usage</th><th>Win %</th><th>Raw winrate</th></tr>'
     Object.keys(dic[mon].item).forEach(item=>{
-      string+='<tr><td></td><td><img src="https://www.smogon.com/forums/media/minisprites/'+item.replace("Zmove:","").replace("formItem:","")+'.png" loading="lazy"></td>'
+      string+='<tr><td></td><td><img src="./src/minisprites/'+item.replace("Zmove:","").replace("formItem:","")+'.png" loading="lazy"></td>'
       string+="<td><b>"+makeCleanUpper(item.replace("Zmove:","").replace("formItem:","").replace("-"," "))+"</b></td>"
       string+='<td>'+(dic[mon].item[item][0]*100/(dic[mon].usage[0])).toFixed(1)+"%</td>";
       string+='<td>'+dic[mon].item[item][0]+'</td>'
@@ -1164,7 +1164,7 @@
     if (mon in dicForms){
       string+='<table id="formUsagePlus"><tr><th COLSPAN=2>Form</th><th>Usage %</th><th>Raw Usage</th><th>Win %</th><th>Raw winrate</th></tr>'
       Object.keys(dicForms[mon]).forEach(form=>{
-        string+='<tr><td><img src="https://www.smogon.com/forums/media/minisprites/'+form+'.png" loading="lazy" width=24px></td>'
+        string+='<tr><td><img src="./src/minisprites/'+form+'.png" loading="lazy" width=24px></td>'
         string+="<td>"+makeCleanUpper(form)+"</td>"
         string+='<td>'+(dicForms[mon][form][0]*100/(dic[mon].usage[0])).toFixed(1)+"%</td>";
         string+='<td>'+dicForms[mon][form][0]+'</td>'
@@ -1198,7 +1198,7 @@
     if (dico["Zmove:"+thing]) thing="Zmove:"+thing
     if (dico["formItem:"+thing]) thing="formItem:"+thing
     Object.keys(dico[thing][1]).forEach(mon=>{
-      string+='<tr><td></td><td><img src="https://www.smogon.com/forums/media/minisprites/'+mon+'.png" loading="lazy"></td>'
+      string+='<tr><td></td><td><img src="./src/minisprites/'+mon+'.png" loading="lazy"></td>'
       string+='<td><b>'+makeCleanUpper(mon)+'</b></td>'
       string+='<td>'+(dico[thing][1][mon]*100/(dico[thing][0][0]||dico[thing][0])).toFixed(1)+"%</td>";
       string+='<td>'+dico[thing][1][mon]+'</td></tr>'
