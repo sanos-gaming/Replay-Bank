@@ -1,37 +1,10 @@
-https://www.smogon.com/forums/threads/teamballo-v-finals-won-by-skeletan-skeledirges.3779489/,Teamballo V,Finals
-https://www.smogon.com/forums/threads/teamballo-v-semifinals.3779138/,Teamballo V,Semifinals
-https://www.smogon.com/forums/threads/teamballo-iv-finals-won-by-anna-pepe-ponytas.3758521/,Teamballo IV,Finals
-https://www.smogon.com/forums/threads/teamballo-iv-semifinals.3758144/,Teamballo IV,Semifinals
-https://www.smogon.com/forums/threads/teamballo-iii-finals-won-by-anna-pepe-ponytas.3732169/,Teamballo III,Finals
-https://www.smogon.com/forums/threads/teamballo-iii-semifinals-tiebreaks-post-24.3731567/,Teamballo III,Semifinals
-https://www.smogon.com/forums/threads/teamballo-ii-finals-won-by-the-tyrannical-tinkatons.3716182/,Teamballo II,Finals
-https://www.smogon.com/forums/threads/teamballo-ii-semifinals.3715331/,Teamballo II,Semifinals
-https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-finals%E3%80%90won-by-dawn-of-lightning%E3%80%91.3762436/,CNPL I,Finals
-https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-semifinal-tiebreak.3762097/,CNPL I,Semifinals Tiebreaks
-https://www.smogon.com/forums/threads/chinese-premier-league-%E4%B8%80-semifinal.3761713/,CNPL I,Semifinals
-https://www.smogon.com/forums/threads/chinese-champions-league-i-finals-won-by-blossom-eternals.3789567/,CNCL I,Finals
-https://www.smogon.com/forums/threads/chinese-champions-league-i-semifinals.3789075/,CNCL I,Semifinals
-https://www.smogon.com/forums/threads/chinese-premier-league-ii-finals-won-by-seven-nights-stardust.3780761/,CNPL II,Finals
-https://www.smogon.com/forums/threads/chinese-premier-league-ii-semifinals.3779920/,CNPL II,Semifinals
-https://www.smogon.com/forums/threads/npl-2026-finals-gewonnen-von-den-ballermann-bierb%C3%A4ren.3790268/,NPL 2026,Finals
-https://www.smogon.com/forums/threads/npl-2026-semifinals.3789600/,NPL 2026,Semifinals
-https://www.smogon.com/forums/threads/npl-2025-finals-won-by-kinetic-kokos.3771684/,NPL 2025,Finals
-https://www.smogon.com/forums/threads/npl-2025-semifinal-tie-break-post-21.3771081/,NPL 2025,Semifinals
-https://www.smogon.com/forums/threads/masters-league-finals-won-by-goldenrod-gholdengos.3765119/,Masters League,Finals
-https://www.smogon.com/forums/threads/masters-league-semifinals.3764848/,Masters League,Semifinals
-https://www.smogon.com/forums/threads/oufl-ii-finals-won-by-celestial-clodsires.3776193/,OUFL II,Finals
-https://www.smogon.com/forums/threads/oufl-ii-semifinals.3775904/,OUFL II,Semifinals
-https://www.smogon.com/forums/threads/oufl-i-finals-slugmas-win.3757750/,OUFL I,Finals
-https://www.smogon.com/forums/threads/oufl-i-semifinals.3757375/,OUFL I,Semifinals
-https://www.smogon.com/forums/threads/lgbtpl-ii-finals-won-by-make-it-its-rain.3785853/,LGBTPL II,Finals
-https://www.smogon.com/forums/threads/lgbtpl-ii-semi-finals.3785600/,LGBTPL II,Semifinals
-https://www.smogon.com/forums/threads/dynasty-premier-league-finals-won-by-celestial-dragons.3782972/,DPL I,Finals
-https://www.smogon.com/forums/threads/dynasty-premier-league-i-semifinals.3782622/,DPL I,Semifinals
-https://www.smogon.com/forums/threads/istt-iii-finals-won-by-the-slugs.3778919/,ISTT III,Finals
-https://www.smogon.com/forums/threads/istt-iii-semifinals.3778588/,ISTT III,Semifinals
-https://www.smogon.com/forums/threads/istt-ii-finals-tiebreaker-17-won-by-the-slugs.3764063/,ISTT II,Finals
-https://www.smogon.com/forums/threads/istt-ii-semifinals.3763732/,ISTT II,Semifinals
-https://www.smogon.com/forums/threads/lower-tiers-world-cup-finals-won-by-us-south.3770001/,Low Tiers WC 2025,Finals
-https://www.smogon.com/forums/threads/lower-tiers-world-cup-semifinals.3769337/,Low Tiers WC 2025,Semifinals
-https://www.smogon.com/forums/threads/mspl-ii-finals-won-by-all-dynasty-emperors.3766581/,MSPL II,Finals
-https://www.smogon.com/forums/threads/mspl-ii-semi-finals-tiebreaks-at-28.3765910/,MSPL II,Semifinals
+https://www.smogon.com/forums/threads/gscpl-vii-finals-won-by-ladder-bayleef-saints.3792072/,GSCPL VII,Finals
+https://www.smogon.com/forums/threads/gscpl-vii-semifinals.3791419/,GSCPL VII,Semifinals
+https://www.smogon.com/forums/threads/umpl-vi-finals-won-by-chilling-cramorants.3792318/,UMPL VI,Finals
+https://www.smogon.com/forums/threads/umpl-vi-semifinals.3791667/,UMPL VI,Semifinals
+https://www.smogon.com/forums/threads/rbypl-vii-re-the-finals-situation-won-by-pampu-primeapes.3792291/,RBYPL VII,Finals
+https://www.smogon.com/forums/threads/rbypl-vii-semifinals.3792010/,RBYPL VII,Semifinals
+https://www.smogon.com/forums/threads/oupl-x-finals-won-by-idle-death-gambits.3792606/,OUPL X,Finals
+https://www.smogon.com/forums/threads/oupl-x-semifinals.3792317/,OUPL X,Semifinals
+https://www.smogon.com/forums/threads/omcl-ii-finals-won-by-falinks-rampage.3792673/,OMCL II,Finals
+https://www.smogon.com/forums/threads/omcl-ii-semifinals.3792394/,OMCL II,Semifinals

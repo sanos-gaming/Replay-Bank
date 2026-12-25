@@ -429,7 +429,7 @@ function warnOnce(message) {
 
 }
 
-// useCSVFile()
+useCSVFile()
 async function useCSVFile(){
   const csv = await fs.readFileSync(path.join(__dirname, "listToImport.txt"),{ encoding: 'utf8', flag: 'r' }).split("\n").map(line=>line.replace("\r","").split(",")).filter(x=>x.length==3||x.length==2)
   for (infos of csv){
@@ -468,7 +468,7 @@ async function createZmoveDic(){
 let monsToUpdate=["arceus","silvally","zacian","zamazenta","urshifu"]
 
 
-refreshData()
+//refreshData()
 async function refreshData(){
   const { promisify } = require('util');
   const db=new sqlite3.Database('./data.db', sqlite3.OPEN_READWRITE)
