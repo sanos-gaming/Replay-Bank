@@ -260,10 +260,16 @@
         else {
           f=forms[1][i].replace("predlc","").replace('bo3',"").replace("dlc1","")
           gen=forms[0]
-          row.insertCell().outerHTML='<td onclick="start(this.dataset.f)" data-f="gen'+gen+f+'" style="cursor: pointer;">'+(f.includes("champions")?"":`Gen ${gen}`)+' <b>'+(formatNameDic[f]||((f.length==2)?f.toUpperCase():(f[0].toUpperCase()+f.slice(1))))+'</b></td>'
+          row.insertCell().outerHTML='<td onclick="start(this.dataset.f)" data-f="gen'+gen+f+'" style="cursor: pointer;">'+((f.includes("champions")||f.includes("vgc"))?"":`Gen ${gen}`)+' <b>'+formatName(f)+'</b></td>'
         }
       })
     }
+  }
+  function formatName(f){
+    if (f in formatNameDic) return formatNameDic[f]
+    if (f.includes("vgc")) f = f.replace("vgc","VGC ")
+    if (f.includes("reg")) f = f.replace("reg", " Reg ").slice(0,-1) + f.at(-1).toUpperCase()
+    return (f.length==2) ? f.toUpperCase():(f[0].toUpperCase()+f.slice(1))
   }
 
   createPokeSearch()
